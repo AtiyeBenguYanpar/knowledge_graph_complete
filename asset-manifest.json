@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/knowledge_graph_complete/static/css/main.cf40e9a9.css",
+    "main.js": "/knowledge_graph_complete/static/js/main.3266dde6.js",
+    "index.html": "/knowledge_graph_complete/index.html",
+    "main.cf40e9a9.css.map": "/knowledge_graph_complete/static/css/main.cf40e9a9.css.map",
+    "main.3266dde6.js.map": "/knowledge_graph_complete/static/js/main.3266dde6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf40e9a9.css",
+    "static/js/main.3266dde6.js"
+  ]
+}

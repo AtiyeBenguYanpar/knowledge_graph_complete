@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/knowledge_graph_complete/static/css/main.cf40e9a9.css",
-    "main.js": "/knowledge_graph_complete/static/js/main.eae6bd75.js",
+    "main.css": "/knowledge_graph_complete/static/css/main.3bb4db64.css",
+    "main.js": "/knowledge_graph_complete/static/js/main.ee458656.js",
     "index.html": "/knowledge_graph_complete/index.html",
-    "main.cf40e9a9.css.map": "/knowledge_graph_complete/static/css/main.cf40e9a9.css.map",
-    "main.eae6bd75.js.map": "/knowledge_graph_complete/static/js/main.eae6bd75.js.map"
+    "main.3bb4db64.css.map": "/knowledge_graph_complete/static/css/main.3bb4db64.css.map",
+    "main.ee458656.js.map": "/knowledge_graph_complete/static/js/main.ee458656.js.map"
   },
   "entrypoints": [
-    "static/css/main.cf40e9a9.css",
-    "static/js/main.eae6bd75.js"
+    "static/css/main.3bb4db64.css",
+    "static/js/main.ee458656.js"
   ]
 }
